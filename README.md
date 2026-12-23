@@ -24,7 +24,7 @@ A pocket roguelite about making video games. Wire your team's work together, shi
 Edit files in `src/`, then run `python3 build.py`.
 
 ## Host it
-- **GitHub Pages:** Settings → Pages → deploy from branch `main`, folder `/ (root)`. The game is then at `https://github.com/cpg-games/ship-it`.
+- **GitHub Pages:** Settings → Pages → deploy from branch `main`, folder `/ (root)`. The game is then at `https://cpg-games.github.io/ship-it/`.
 - **itch.io:** zip `index.html` alone and upload as an HTML game played in the browser.
 
 ## Credits and notes
